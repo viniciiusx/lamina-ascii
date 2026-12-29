@@ -1,8 +1,8 @@
 {
-  "content_version": 1300,
-  "version": "13.0",
+  "content_version": 1400,
+  "version": "14.0",
   "package_url": "lamina-ascii.pck",
-  "size": 11669520,
-  "sha256": "eb5485aeb20d72a244102f6e947930b3f176af0e37a30fce46a80b54f8c3ddb3",
-  "notes": "v13: HUD circular com icones por acao/poder e barras em arco; arborizacao realista pintada por imagem gerada (carvalho, pinheiro, arvore morta, arbusto, dourada e conifera) sobre troncos fisicos; botao de alternar poderes Kamehameha/Chidori/Bolas de Fogo, com novo poder de bolas de fogo pelas maos, explosoes e som."
+  "package_size": 12933792,
+  "sha256": "3c60253605a7422cf010504fb5c2db52de7911f5ba55650dece2bb68db5675fe",
+  "notes": "v14: efeitos realistas pintados (fogo com linguas/fumaca/brasa, raio/chidori ramificado, kamehameha com plasma fluindo) e HUD personalizavel nas configuracoes (arrastar botoes/barras/joysticks, tamanho, opacidade, salvar e restaurar)."
 }
