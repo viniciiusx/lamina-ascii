@@ -1,8 +1,8 @@
 {
-  "content_version": 1200,
-  "version": "12.0",
+  "content_version": 1300,
+  "version": "13.0",
   "package_url": "lamina-ascii.pck",
-  "size": 9890768,
-  "sha256": "4ccdb39e783d5df22d2d95f541e0876e23295c28012531f0b91240f315093eea",
-  "notes": "v12: CHIDORI estilo Sasuke (botao proprio; tela escurece, feixe de luz sobre o boneco, raios caindo do ceu, esfera eletrica azul/branca na mao com faiscas e trovao; solta avancando ate o inimigo mais perto com rajada de trovao, dano alto, cooldown 10s); cenario pintado de verdade com texturas geradas pela nossa imagem (grama, terra, pedra, madeira, telha, parede e mais) no chao, casas, arvores e objetos, composicao e luz reforcadas estilo Unfallen."
+  "size": 11669520,
+  "sha256": "eb5485aeb20d72a244102f6e947930b3f176af0e37a30fce46a80b54f8c3ddb3",
+  "notes": "v13: HUD circular com icones por acao/poder e barras em arco; arborizacao realista pintada por imagem gerada (carvalho, pinheiro, arvore morta, arbusto, dourada e conifera) sobre troncos fisicos; botao de alternar poderes Kamehameha/Chidori/Bolas de Fogo, com novo poder de bolas de fogo pelas maos, explosoes e som."
 }
