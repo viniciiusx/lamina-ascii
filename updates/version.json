@@ -1,8 +1,8 @@
 {
-  "content_version": 600,
-  "version": "6.0",
+  "content_version": 700,
+  "version": "7.0",
   "package_url": "lamina-ascii.pck",
-  "size": 4133440,
-  "sha256": "7b1e0343f66dfc1f23cec994862d86f3b530c105d1f146dc95bc34eaecdc6edb",
-  "notes": "v6: cenario pixel pintado, casa entravel com raio-x e loot, som real CC0, ondas numeradas com chefe a cada 5, nivel/XP e melhorias com orbes, combo 3 cortes, pulo e rolamento pintados, recorde salvo."
+  "size": 4150384,
+  "sha256": "e153122644d67f4cfc371ee78d081ea4a96fb2aa22070f8e45ff448193873103",
+  "notes": "v7: objetos fixos no mapa (base ancorada, sombra de contato, colisao), mapa bem maior com vila/cemiterio/floresta/campo e 4 casas entraveis com raio-x e loot, Kamehameha com carga e raio gigante azul."
 }
