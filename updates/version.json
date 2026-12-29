@@ -1,8 +1,8 @@
 {
-  "content_version": 500,
-  "version": "5.0",
+  "content_version": 600,
+  "version": "6.0",
   "package_url": "lamina-ascii.pck",
-  "size": 1039328,
-  "sha256": "cba22ede99d8f7b466dd7b91e2366bd8deefce7216ef341fd751452fe9d763e8",
-  "notes": "v5: espadachim pixel pintado (walk/run/idle/ataque 8 direcoes) e zumbis pixel no lugar do boneco 3D, sombra no chao, ASCII ligavel."
+  "size": 4133440,
+  "sha256": "7b1e0343f66dfc1f23cec994862d86f3b530c105d1f146dc95bc34eaecdc6edb",
+  "notes": "v6: cenario pixel pintado, casa entravel com raio-x e loot, som real CC0, ondas numeradas com chefe a cada 5, nivel/XP e melhorias com orbes, combo 3 cortes, pulo e rolamento pintados, recorde salvo."
 }
