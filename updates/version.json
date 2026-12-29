@@ -1,8 +1,8 @@
 {
-  "content_version": 1000,
-  "version": "10.0",
+  "content_version": 1100,
+  "version": "11.0",
   "package_url": "lamina-ascii.pck",
-  "size": 6248272,
-  "sha256": "4f927fba43b925b6c276a0ae1e7c86885bf27385ee13473aa26a5e37c4eae65d",
-  "notes": "v10: Kamehameha sem grito e sem legenda, com som japones original de poder (taiko/shamisen/shakuhachi); 4 casas novas pintadas entráveis com raio-x; tela cheia de verdade (expand, sem barras); HUD profissional com paineis; rifle nas costas e troca arma/espada com tiro, mira assistida, municao e recarga."
+  "size": 7286336,
+  "sha256": "fce06196d4f153c8fa37ced10d10a99aa7e7bc1e60f10b033a06e8840ac403c5",
+  "notes": "v11: casas fisicas 3D de verdade (paredes/telhado/porta/janelas pixel, sombra real, raio-x ao entrar), arvores e objetos fisicos; campanha em 4 fases vila-cemiterio-floresta-campo com chefe e clima por fase; missoes defender/cacar chefe/resgatar a Lia; aldeoes NPC com dialogo e loja/ferreiro/igreja por orbes; dia explorar, noite horda; coop local (teclado setas ou companheiro IA); icone novo do espadachim pixel com a espada vermelha."
 }
