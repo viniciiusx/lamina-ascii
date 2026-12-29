@@ -1,8 +1,8 @@
 {
-  "content_version": 700,
-  "version": "7.0",
+  "content_version": 800,
+  "version": "8.0",
   "package_url": "lamina-ascii.pck",
-  "size": 4150384,
-  "sha256": "e153122644d67f4cfc371ee78d081ea4a96fb2aa22070f8e45ff448193873103",
-  "notes": "v7: objetos fixos no mapa (base ancorada, sombra de contato, colisao), mapa bem maior com vila/cemiterio/floresta/campo e 4 casas entraveis com raio-x e loot, Kamehameha com carga e raio gigante azul."
+  "size": 4163648,
+  "sha256": "484466206295d41381e8d9f0d0dd64291c3713a9d931d92c0cc15f469c7a395e",
+  "notes": "v8: clima vivo (chuva que vem/vai, relampago+trovao, nevoa dinamica, vento na grama/arvores), luz real nos sprites, numeros de dano/flash branco/shake/zoom, sangue que fica no chao, orbe com brilho e rastro, nuvens na lua, estrela cadente, amanhecer por onda e ASCII com bloom."
 }
