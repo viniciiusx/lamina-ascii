@@ -1,8 +1,8 @@
 {
-  "content_version": 800,
-  "version": "8.0",
+  "content_version": 900,
+  "version": "9.0",
   "package_url": "lamina-ascii.pck",
-  "size": 4163648,
-  "sha256": "484466206295d41381e8d9f0d0dd64291c3713a9d931d92c0cc15f469c7a395e",
-  "notes": "v8: clima vivo (chuva que vem/vai, relampago+trovao, nevoa dinamica, vento na grama/arvores), luz real nos sprites, numeros de dano/flash branco/shake/zoom, sangue que fica no chao, orbe com brilho e rastro, nuvens na lua, estrela cadente, amanhecer por onda e ASCII com bloom."
+  "size": 4643584,
+  "sha256": "576f920abf961004cc79006ad56ee6d3f339388444784d50bda2b39a449a42b8",
+  "notes": "v9: casas/objetos/vegetacao ancorados (alicerce de pedra, degraus, monte de terra e raizes, sombra casada), Kamehameha com aura/rochas levitando/halo/espirais/explosao final e grito original sintetizado, 10 ataques pintados em sequencia sem repetir com onda de lamina no finalizador."
 }
