@@ -1,8 +1,8 @@
 {
-  "content_version": 1100,
-  "version": "11.0",
+  "content_version": 1200,
+  "version": "12.0",
   "package_url": "lamina-ascii.pck",
-  "size": 7286336,
-  "sha256": "fce06196d4f153c8fa37ced10d10a99aa7e7bc1e60f10b033a06e8840ac403c5",
-  "notes": "v11: casas fisicas 3D de verdade (paredes/telhado/porta/janelas pixel, sombra real, raio-x ao entrar), arvores e objetos fisicos; campanha em 4 fases vila-cemiterio-floresta-campo com chefe e clima por fase; missoes defender/cacar chefe/resgatar a Lia; aldeoes NPC com dialogo e loja/ferreiro/igreja por orbes; dia explorar, noite horda; coop local (teclado setas ou companheiro IA); icone novo do espadachim pixel com a espada vermelha."
+  "size": 9890768,
+  "sha256": "4ccdb39e783d5df22d2d95f541e0876e23295c28012531f0b91240f315093eea",
+  "notes": "v12: CHIDORI estilo Sasuke (botao proprio; tela escurece, feixe de luz sobre o boneco, raios caindo do ceu, esfera eletrica azul/branca na mao com faiscas e trovao; solta avancando ate o inimigo mais perto com rajada de trovao, dano alto, cooldown 10s); cenario pintado de verdade com texturas geradas pela nossa imagem (grama, terra, pedra, madeira, telha, parede e mais) no chao, casas, arvores e objetos, composicao e luz reforcadas estilo Unfallen."
 }
