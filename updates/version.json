@@ -1,8 +1,8 @@
 {
-  "content_version": 200,
-  "version": "2.0",
+  "content_version": 300,
+  "version": "3.0",
   "package_url": "lamina-ascii.pck",
-  "size": 61760,
-  "sha256": "a717db6be50080455d218f69964eaaa5c83108eb2e36a38c14d738e347fbf18c",
-  "notes": "Visual v2, movimentação corrigida nas 8 direções, ASCII fino e atualização pela nuvem."
+  "size": 1624048,
+  "sha256": "113048e86045d6e69bb147dc7e42aad0f796ed70fc4dac3c35186bbd7ed7a712",
+  "notes": "Espadachim 3D TRELLIS rigado com animacoes andar/correr/pular/cortes, direcao corrigida."
 }
