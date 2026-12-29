@@ -1,0 +1,8 @@
+{
+  "content_version": 200,
+  "version": "2.0",
+  "package_url": "lamina-ascii.pck",
+  "size": 61760,
+  "sha256": "a717db6be50080455d218f69964eaaa5c83108eb2e36a38c14d738e347fbf18c",
+  "notes": "Visual v2, movimentação corrigida nas 8 direções, ASCII fino e atualização pela nuvem."
+}
