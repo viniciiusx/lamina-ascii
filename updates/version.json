@@ -1,8 +1,8 @@
 {
-  "content_version": 900,
-  "version": "9.0",
+  "content_version": 1000,
+  "version": "10.0",
   "package_url": "lamina-ascii.pck",
-  "size": 4643584,
-  "sha256": "576f920abf961004cc79006ad56ee6d3f339388444784d50bda2b39a449a42b8",
-  "notes": "v9: casas/objetos/vegetacao ancorados (alicerce de pedra, degraus, monte de terra e raizes, sombra casada), Kamehameha com aura/rochas levitando/halo/espirais/explosao final e grito original sintetizado, 10 ataques pintados em sequencia sem repetir com onda de lamina no finalizador."
+  "size": 6248272,
+  "sha256": "4f927fba43b925b6c276a0ae1e7c86885bf27385ee13473aa26a5e37c4eae65d",
+  "notes": "v10: Kamehameha sem grito e sem legenda, com som japones original de poder (taiko/shamisen/shakuhachi); 4 casas novas pintadas entráveis com raio-x; tela cheia de verdade (expand, sem barras); HUD profissional com paineis; rifle nas costas e troca arma/espada com tiro, mira assistida, municao e recarga."
 }
