@@ -1,8 +1,8 @@
 {
-  "content_version": 1400,
-  "version": "14.0",
+  "content_version": 1500,
+  "version": "15.0",
   "package_url": "lamina-ascii.pck",
-  "package_size": 12933792,
-  "sha256": "3c60253605a7422cf010504fb5c2db52de7911f5ba55650dece2bb68db5675fe",
-  "notes": "v14: efeitos realistas pintados (fogo com linguas/fumaca/brasa, raio/chidori ramificado, kamehameha com plasma fluindo) e HUD personalizavel nas configuracoes (arrastar botoes/barras/joysticks, tamanho, opacidade, salvar e restaurar)."
+  "package_size": 17066592,
+  "sha256": "7b4bebdebdb31db29c35b0b0cf04539666ace621df03f6418185b678c3281b0b",
+  "notes": "v15: poder do fogo refeito espetacular pintado por imagem (projetil alongado nucleo branco, jato, vortice girando, explosao radial, pilar e fumaca com brasas) e plantas vivas pintadas espalhadas pelo cenario (arbusto florido, grama alta, flores, samambaia, dourada e magica)."
 }
