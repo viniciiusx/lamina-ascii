@@ -1,8 +1,8 @@
 {
-  "content_version": 300,
-  "version": "3.0",
+  "content_version": 400,
+  "version": "4.0",
   "package_url": "lamina-ascii.pck",
-  "size": 1624048,
-  "sha256": "113048e86045d6e69bb147dc7e42aad0f796ed70fc4dac3c35186bbd7ed7a712",
-  "notes": "Espadachim 3D TRELLIS rigado com animacoes andar/correr/pular/cortes, direcao corrigida."
+  "size": 1612848,
+  "sha256": "6df035c678e78eb1068fa9e95c02c1f5258b2f3f212b415b21492e796a70fd48",
+  "notes": "v4: personagem repesado e animacao corrigida, botoes multitouch, estilo Unfallen (tilt-shift, contorno, orbes dourados, circulo magico, horda, caminho de pedras, arvore morta)."
 }
