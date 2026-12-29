@@ -1,8 +1,8 @@
 {
-  "content_version": 400,
-  "version": "4.0",
+  "content_version": 500,
+  "version": "5.0",
   "package_url": "lamina-ascii.pck",
-  "size": 1612848,
-  "sha256": "6df035c678e78eb1068fa9e95c02c1f5258b2f3f212b415b21492e796a70fd48",
-  "notes": "v4: personagem repesado e animacao corrigida, botoes multitouch, estilo Unfallen (tilt-shift, contorno, orbes dourados, circulo magico, horda, caminho de pedras, arvore morta)."
+  "size": 1039328,
+  "sha256": "cba22ede99d8f7b466dd7b91e2366bd8deefce7216ef341fd751452fe9d763e8",
+  "notes": "v5: espadachim pixel pintado (walk/run/idle/ataque 8 direcoes) e zumbis pixel no lugar do boneco 3D, sombra no chao, ASCII ligavel."
 }
