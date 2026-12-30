@@ -1,8 +1,8 @@
 {
-  "content_version": 1700,
-  "version": "17.0",
+  "content_version": 1800,
+  "version": "18.0",
   "package_url": "lamina-ascii.pck",
-  "package_size": 20052672,
-  "sha256": "0ffcd0a8817e7a6c5ccc7bd3e863baaf4a1598619d044387c8b3b62859835418",
-  "notes": "v17: CORRIGE a atualizacao pela nuvem (boot lia 'size' e o manifesto usa 'package_size' - download era descartado); maos pegando fogo no lancamento, bola envolvida em chamas durante todo o voo, matinhos pintados realistas no lugar dos fiapos, selo v17 visivel."
+  "package_size": 20905776,
+  "sha256": "2cff6ff0df75368304ef867b66cb3e91b1fa6d674fcd144d80b369bc6d474e0a",
+  "notes": "v18: arbustos baixos tipo grama pintada, raios do Chidori finos e ramificados, novo poder FANTASMA (guerreiro espectral roxo gigante atras do personagem com espada grande soltando 4 rajadas cortantes, cooldown 14s), selo v18 visivel."
 }
