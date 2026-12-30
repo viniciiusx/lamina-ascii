@@ -1,8 +1,8 @@
 {
-  "content_version": 1500,
-  "version": "15.0",
+  "content_version": 1600,
+  "version": "16.0",
   "package_url": "lamina-ascii.pck",
-  "package_size": 17066592,
-  "sha256": "7b4bebdebdb31db29c35b0b0cf04539666ace621df03f6418185b678c3281b0b",
-  "notes": "v15: poder do fogo refeito espetacular pintado por imagem (projetil alongado nucleo branco, jato, vortice girando, explosao radial, pilar e fumaca com brasas) e plantas vivas pintadas espalhadas pelo cenario (arbusto florido, grama alta, flores, samambaia, dourada e magica)."
+  "package_size": 18675840,
+  "sha256": "d3ab2853de1d5364afefb6e93316861a06f45422f0bcaa35c946a91b2c99a22f",
+  "notes": "v16: bolas de fogo GIGANTES de verdade (projetil 2,6m, rastro e impacto enormes, sprites antigos de fogo removidos do pacote) e 174 arbustos espetaculares pintados por imagem balancando no vento e farfalhando ao passar perto."
 }
