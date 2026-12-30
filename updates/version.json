@@ -1,8 +1,8 @@
 {
-  "content_version": 1600,
-  "version": "16.0",
+  "content_version": 1700,
+  "version": "17.0",
   "package_url": "lamina-ascii.pck",
-  "package_size": 18675840,
-  "sha256": "d3ab2853de1d5364afefb6e93316861a06f45422f0bcaa35c946a91b2c99a22f",
-  "notes": "v16: bolas de fogo GIGANTES de verdade (projetil 2,6m, rastro e impacto enormes, sprites antigos de fogo removidos do pacote) e 174 arbustos espetaculares pintados por imagem balancando no vento e farfalhando ao passar perto."
+  "package_size": 20052672,
+  "sha256": "0ffcd0a8817e7a6c5ccc7bd3e863baaf4a1598619d044387c8b3b62859835418",
+  "notes": "v17: CORRIGE a atualizacao pela nuvem (boot lia 'size' e o manifesto usa 'package_size' - download era descartado); maos pegando fogo no lancamento, bola envolvida em chamas durante todo o voo, matinhos pintados realistas no lugar dos fiapos, selo v17 visivel."
 }
