@@ -1,8 +1,8 @@
 {
-  "content_version": 2100,
-  "version": "21.0",
+  "content_version": 2200,
+  "version": "22.0",
   "package_url": "lamina-ascii.pck",
-  "package_size": 24666304,
-  "sha256": "9d335bbf9a4e2a7bd13178f81811923af55f57b5aca9a88a030eea45bd96daca",
-  "notes": "v21: rifle e arco removidos (sem botao TROCAR, so espada), nova fase 5 Vila Ninja japonesa alem do cemiterio (torii, casas de telhado, lanternas de pedra e vermelhas, bambu, cerejeiras) com ninjas rapidos de katana (investida, corte e shuriken) e chefao Mestre Ninja, novo poder FORCA no ciclo PODER (3 murros no chao, rachadura, explosao de terra e pedras voando nos inimigos, dano em area, cooldown 11s), selo v21 visivel, otimizacoes mantidas."
+  "package_size": 18881952,
+  "sha256": "f4bac81f6cd43226aa413dee2fe69c53cac4e77a4f4b7baa6a0c91d2dab821ef",
+  "notes": "v22: inimigos viram bonecos 3D de verdade modelados e articulados (zumbi, corredor, cuspidor, brutamontes de pedra, ninja de katana, Mestre Ninja e Cavaleiro Espectral com capa e espadao), animados por codigo andar/correr/atacar/morrer, sem imagem colada; poder FORCA 3D real: punho de pedra 3D socando, chao rachando em 3D com lava e placas levantadas, pedras 3D voando girando com fisica e quique, anel de poeira e particulas; sprites antigos de inimigo e da FORCA fora do pacote (pacote menor), selo v22 visivel, otimizacoes mantidas."
 }
