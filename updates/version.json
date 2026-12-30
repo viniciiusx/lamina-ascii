@@ -1,8 +1,8 @@
 {
-  "content_version": 1800,
-  "version": "18.0",
+  "content_version": 1900,
+  "version": "19.0",
   "package_url": "lamina-ascii.pck",
-  "package_size": 20905776,
-  "sha256": "2cff6ff0df75368304ef867b66cb3e91b1fa6d674fcd144d80b369bc6d474e0a",
-  "notes": "v18: arbustos baixos tipo grama pintada, raios do Chidori finos e ramificados, novo poder FANTASMA (guerreiro espectral roxo gigante atras do personagem com espada grande soltando 4 rajadas cortantes, cooldown 14s), selo v18 visivel."
+  "package_size": 18893088,
+  "sha256": "f3d0e9001f35b67f4a2621f99e6489207288c14060e4023626361386e7c8d90e",
+  "notes": "v19: so grama pequena pintada (sem arbustos/plantas grandes), botao TELEPORTE com portal e invencibilidade breve, combo final solta lamina de fogo realista, otimizacao de FPS (menos instancias/particulas, MSAA desligado, escala 0.85, sombras menores, medidor FPS), chefao novo Cavaleiro Espectral nao-zumbi com rajada, salto com impacto e invocacao, selo v19 visivel."
 }
