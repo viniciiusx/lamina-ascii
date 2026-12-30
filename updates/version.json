@@ -1,8 +1,8 @@
 {
-  "content_version": 2000,
-  "version": "20.0",
+  "content_version": 2100,
+  "version": "21.0",
   "package_url": "lamina-ascii.pck",
-  "package_size": 21307120,
-  "sha256": "e89f7d730dcc5dbb3c08ffae1218fca2aaeb8b27084bbc24e10baaff4ad0f341",
-  "notes": "v20: inimigos novos pintados (corredor com investida, cuspidor de acido a distancia, brutamontes com batida no chao), musica de fundo original sintetizada com tensao no chefao e impactos mais fortes, arco no TROCAR (espada/rifle/arco) com flecha de energia, rio com ponte atravessavel e caverna exploravel com loot de cristal, balas do rifle realistas (tracante fino em 3 camadas com nucleo quente, clarao de boca alongado, impacto com faiscas e poeira), selo v20 visivel, otimizacoes da v19 mantidas."
+  "package_size": 24666304,
+  "sha256": "9d335bbf9a4e2a7bd13178f81811923af55f57b5aca9a88a030eea45bd96daca",
+  "notes": "v21: rifle e arco removidos (sem botao TROCAR, so espada), nova fase 5 Vila Ninja japonesa alem do cemiterio (torii, casas de telhado, lanternas de pedra e vermelhas, bambu, cerejeiras) com ninjas rapidos de katana (investida, corte e shuriken) e chefao Mestre Ninja, novo poder FORCA no ciclo PODER (3 murros no chao, rachadura, explosao de terra e pedras voando nos inimigos, dano em area, cooldown 11s), selo v21 visivel, otimizacoes mantidas."
 }
