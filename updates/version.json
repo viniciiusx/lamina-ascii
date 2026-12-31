@@ -1,8 +1,8 @@
 {
-  "content_version": 2400,
-  "version": "24.0",
+  "content_version": 2500,
+  "version": "25.0",
   "package_url": "lamina-ascii.pck",
-  "package_size": 20542448,
-  "sha256": "a3b06e37c76550141e583799b37307ee07dbcce1638ebbf6232da3bfe26d3f5d",
-  "notes": "v24: inimigos e chefões bonecos 3D de verdade (zumbi, corredor, cuspidor, brutamontes, ninja, Mestre Ninja e Cavaleiro Espectral) com malha suave detalhada, textura gerada por imagem, articulados e animados por código andar/atacar/morrer — nada de imagem papel; água do rio realista com ondulação, reflexo fresnel, brilho especular, transparência e espuma nas margens; selo v24, otimizações mantidas."
+  "package_size": 22264992,
+  "sha256": "8bb20b5084ebd3dc572aafda27729c3f1231e85c71337f168bbbbbe656d37880",
+  "notes": "v25: inimigos e chefões no mesmo modelo do personagem principal — pixel art pintada gerada por imagem nas 8 direções, andar 6 quadros + ataque 2 (zumbi, corredor, cuspidor, brutamontes, ninja, Mestre Ninja e Cavaleiro Espectral), direção pelo movimento, flash ao tomar dano, morte caindo de lado; selo v25, otimizações mantidas."
 }
