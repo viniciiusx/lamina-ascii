@@ -1,8 +1,8 @@
 {
-  "content_version": 2200,
-  "version": "22.0",
+  "content_version": 2300,
+  "version": "23.0",
   "package_url": "lamina-ascii.pck",
-  "package_size": 18881952,
-  "sha256": "f4bac81f6cd43226aa413dee2fe69c53cac4e77a4f4b7baa6a0c91d2dab821ef",
-  "notes": "v22: inimigos viram bonecos 3D de verdade modelados e articulados (zumbi, corredor, cuspidor, brutamontes de pedra, ninja de katana, Mestre Ninja e Cavaleiro Espectral com capa e espadao), animados por codigo andar/correr/atacar/morrer, sem imagem colada; poder FORCA 3D real: punho de pedra 3D socando, chao rachando em 3D com lava e placas levantadas, pedras 3D voando girando com fisica e quique, anel de poeira e particulas; sprites antigos de inimigo e da FORCA fora do pacote (pacote menor), selo v22 visivel, otimizacoes mantidas."
+  "package_size": 21322240,
+  "sha256": "4de643726c166bbe39f2f4d1833a72393f04104aadfc2f3aa63d6105e1f26b7e",
+  "notes": "v23: inimigos e chefões com arte pintada de alta qualidade gerada por imagem (zumbi, corredor, cuspidor, brutamontes de pedra com lava, ninja, Mestre Ninja e Cavaleiro Espectral), animados com balanço/inclinação/ataque e flash; novo mapa selecionável Vale da Neve (tela de escolha de mapa ao abrir e botão MAPA: Vila da Lâmina ou Vale da Neve com chão de neve, pinheiros/cabanas/cristais/bonecos pintados, rio congelado e neve caindo); minimapa no HUD com jogador, casas, NPCs, inimigos, chefão, zonas, rio/ponte, caverna e objetivo, editável no CONFIG (22 itens); selo v23, otimizações mantidas."
 }
