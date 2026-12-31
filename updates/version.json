@@ -1,8 +1,8 @@
 {
-  "content_version": 2800,
-  "version": "28.0",
+  "content_version": 2900,
+  "version": "29.0",
   "package_url": "lamina-ascii.pck",
-  "package_size": 24353648,
-  "sha256": "c2eb205f2e596881af1d076a6cae35d005713ace7b904cecc19ce3c24e51df5f",
-  "notes": "v28: MULTIPLAYER local 1x1 no mesmo Wi-Fi (ENet/UDP, sem servidor pago): um celular cria a sala e mostra o codigo/IP, o outro digita e entra; arena de duelo, barras de vida dos dois, placar, melhor de 3 rounds, tela de vitoria/derrota com revanche e menu. Quatro personagens jogaveis bem diferentes no duelo e na historia (menu PERSONAGEM): Espadachim equilibrado (Lamina Celestial), Ninja rapido de combo relampago (Investida Sombria + shurikens), Maga de Gelo com ataque basico a distancia que lentifica (Nevasca em area) e Brutamontes tanque de pedra lento e pesado (Forca). Cada um com visual pixel 8 direcoes, vida/velocidade/dano/combo proprios; personagem salvo no progresso. Historia intacta, duelo nao sobrescreve o save. Selo v28."
+  "package_size": 24358720,
+  "sha256": "7ba717a434fdfec683c429f8964b97241bd5ac8d51f8e7c2336938ce44f2346d",
+  "notes": "v29: multiplayer corrigido. Teclado numerico proprio na tela para digitar o codigo/IP da sala (o teclado do Android nao abria no campo): visor grande, teclas 0-9, ponto, apagar e limpar. Ao CRIAR SALA o dono entra direto na arena e fica testando movimento, ataques e poderes livremente enquanto espera, com o codigo da sala grande no topo; quem entra tambem cai na arena. Quando o rival conecta, contagem 3-2-1 e o duelo melhor de 3 comeca. Selo v29."
 }
