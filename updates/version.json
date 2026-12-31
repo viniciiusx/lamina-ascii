@@ -1,8 +1,8 @@
 {
-  "content_version": 2300,
-  "version": "23.0",
+  "content_version": 2400,
+  "version": "24.0",
   "package_url": "lamina-ascii.pck",
-  "package_size": 21322240,
-  "sha256": "4de643726c166bbe39f2f4d1833a72393f04104aadfc2f3aa63d6105e1f26b7e",
-  "notes": "v23: inimigos e chefões com arte pintada de alta qualidade gerada por imagem (zumbi, corredor, cuspidor, brutamontes de pedra com lava, ninja, Mestre Ninja e Cavaleiro Espectral), animados com balanço/inclinação/ataque e flash; novo mapa selecionável Vale da Neve (tela de escolha de mapa ao abrir e botão MAPA: Vila da Lâmina ou Vale da Neve com chão de neve, pinheiros/cabanas/cristais/bonecos pintados, rio congelado e neve caindo); minimapa no HUD com jogador, casas, NPCs, inimigos, chefão, zonas, rio/ponte, caverna e objetivo, editável no CONFIG (22 itens); selo v23, otimizações mantidas."
+  "package_size": 20542448,
+  "sha256": "a3b06e37c76550141e583799b37307ee07dbcce1638ebbf6232da3bfe26d3f5d",
+  "notes": "v24: inimigos e chefões bonecos 3D de verdade (zumbi, corredor, cuspidor, brutamontes, ninja, Mestre Ninja e Cavaleiro Espectral) com malha suave detalhada, textura gerada por imagem, articulados e animados por código andar/atacar/morrer — nada de imagem papel; água do rio realista com ondulação, reflexo fresnel, brilho especular, transparência e espuma nas margens; selo v24, otimizações mantidas."
 }
