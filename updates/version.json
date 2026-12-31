@@ -1,8 +1,8 @@
 {
-  "content_version": 3100,
-  "version": "31.0",
+  "content_version": 3200,
+  "version": "32.0",
   "package_url": "lamina-ascii.pck",
-  "package_size": 26670544,
-  "sha256": "97c3ab2e2a15b1ad27b5cf51f596947a35756deb1ad609e18f43b537811952db",
-  "notes": "v31: animacoes dos personagens jogaveis refeitas igual ao principal (folhas novas com passada de verdade nas 8 direcoes, andar/parado/preparacao/golpe/recuperacao/morto, fase pela distancia andada sem deslizar). Golem de Pedra corrigido: murro estendido legivel, escala uniforme sem pulsar de tamanho, impacto no tempo do golpe. Efeitos de especial, sequencia de golpes, fogo e poderes nao ficam mais presos no mapa: todo efeito expira em qualquer tela, rachadura/sangue/fumaca curtos. Selo v31."
+  "package_size": 28671696,
+  "sha256": "57065c0f03ce69e4df5d93ae2f40d275785d326866d3135703038e96662fd166",
+  "notes": "v32: os 8 itens do Antonio. Historia so com o personagem principal (sem selecao no menu) e ele tem todas as habilidades do multiplayer (combo, teletransporte, especial e Lamina Celestial no ciclo de poderes). Ninja/Maga/Golem so no multiplayer, com folhas novas geradas por imagem e corpo igual ao principal (nada de papel fino), animacoes nas 8 direcoes por estilo de luta. Configuracao da historia ganhou botao MENU que salva e volta ao menu. Especiais de todos com arte gerada nova + efeito 3D de verdade (cristais de gelo, aneis sombrios com shurikens, cone de lava com rochas, arco de lamina celestial); botao especial so do principal. Vila Ninja toda 3D: 5 casas japonesas fisicas entraveis com raio-x, torii, cerejeiras, bambu e lanternas modelados com textura gerada. Selo v32."
 }
