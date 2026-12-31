@@ -1,8 +1,8 @@
 {
-  "content_version": 2700,
-  "version": "27.0",
+  "content_version": 2800,
+  "version": "28.0",
   "package_url": "lamina-ascii.pck",
-  "package_size": 23181376,
-  "sha256": "33802a20f5bf0b9773950108747a8f86f798d087da4ff69bb6acb7fd0f33e272",
-  "notes": "v27: progresso salvo automaticamente (fase, estado, nível/XP, orbes, melhorias, mapa, posição, recorde e estatísticas) com Continuar ao abrir; história completa com objetivo claro por fase, fase final Trono Espectral após a Vila Ninja, chefão final REI ESPECTRAL e tela de vitória com estatísticas/modo livre/menu/jogar de novo; tela inicial bonita com arte gerada e botões Jogar/Continuar/Mapas/Config; loja permanente com orbes em vida, dano, velocidade e cooldown dos poderes (níveis 0-10, custos crescentes, mantida ao fechar/morrer/recomeçar); selo v27 e otimizações mantidas."
+  "package_size": 24353648,
+  "sha256": "c2eb205f2e596881af1d076a6cae35d005713ace7b904cecc19ce3c24e51df5f",
+  "notes": "v28: MULTIPLAYER local 1x1 no mesmo Wi-Fi (ENet/UDP, sem servidor pago): um celular cria a sala e mostra o codigo/IP, o outro digita e entra; arena de duelo, barras de vida dos dois, placar, melhor de 3 rounds, tela de vitoria/derrota com revanche e menu. Quatro personagens jogaveis bem diferentes no duelo e na historia (menu PERSONAGEM): Espadachim equilibrado (Lamina Celestial), Ninja rapido de combo relampago (Investida Sombria + shurikens), Maga de Gelo com ataque basico a distancia que lentifica (Nevasca em area) e Brutamontes tanque de pedra lento e pesado (Forca). Cada um com visual pixel 8 direcoes, vida/velocidade/dano/combo proprios; personagem salvo no progresso. Historia intacta, duelo nao sobrescreve o save. Selo v28."
 }
