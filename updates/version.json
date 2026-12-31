@@ -1,8 +1,8 @@
 {
-  "content_version": 3000,
-  "version": "30.0",
+  "content_version": 3100,
+  "version": "31.0",
   "package_url": "lamina-ascii.pck",
-  "package_size": 26761616,
-  "sha256": "17601278f602e27743c396da561b7c9aefc12c158c00be163af549b29638c5fb",
-  "notes": "v30: Golem de Pedra com estilo proprio (murro direito/esquerdo, martelo de dois punhos, pisao sismico e terremoto — sem cortes de espada, chute ou lamina de fogo); ninja com katana propria e maga so com cajado de gelo. Personagens jogaveis com animacoes completas nas 8 direcoes igual ao principal (andar, parado, preparacao, golpe, recuperacao e morto). Teletransporte exclusivo do espadachim. No multiplayer, personagem escolhido por um fica bloqueado para o outro. Poderes com arte gerada realista em camadas, luz e particulas. Selo v30."
+  "package_size": 26670544,
+  "sha256": "97c3ab2e2a15b1ad27b5cf51f596947a35756deb1ad609e18f43b537811952db",
+  "notes": "v31: animacoes dos personagens jogaveis refeitas igual ao principal (folhas novas com passada de verdade nas 8 direcoes, andar/parado/preparacao/golpe/recuperacao/morto, fase pela distancia andada sem deslizar). Golem de Pedra corrigido: murro estendido legivel, escala uniforme sem pulsar de tamanho, impacto no tempo do golpe. Efeitos de especial, sequencia de golpes, fogo e poderes nao ficam mais presos no mapa: todo efeito expira em qualquer tela, rachadura/sangue/fumaca curtos. Selo v31."
 }
