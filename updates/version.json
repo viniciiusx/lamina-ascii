@@ -1,8 +1,8 @@
 {
-  "content_version": 2500,
-  "version": "25.0",
+  "content_version": 2600,
+  "version": "26.0",
   "package_url": "lamina-ascii.pck",
-  "package_size": 22264992,
-  "sha256": "8bb20b5084ebd3dc572aafda27729c3f1231e85c71337f168bbbbbe656d37880",
-  "notes": "v25: inimigos e chefões no mesmo modelo do personagem principal — pixel art pintada gerada por imagem nas 8 direções, andar 6 quadros + ataque 2 (zumbi, corredor, cuspidor, brutamontes, ninja, Mestre Ninja e Cavaleiro Espectral), direção pelo movimento, flash ao tomar dano, morte caindo de lado; selo v25, otimizações mantidas."
+  "package_size": 22393120,
+  "sha256": "f7b7d046d5128626289890039b23c40a8f265e11a45dfac78cc4d93ef0f4de76",
+  "notes": "v26: inimigos e chefões com animações completas nas 8 direções igual ao herói — andar/correr 8 quadros (7 zumbi/mestre), parado respirando, ataque preparação/golpe e morto caído, folhas novas geradas por imagem em assets/inimigos26; ciclo dirigido pela distância real percorrida (pé não desliza), direção suavizada com histerese, pés ancorados no chão, sombra de contato firme pulsando no passo e poeira no contato; selo v26, otimizações mantidas."
 }
