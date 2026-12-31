@@ -1,8 +1,8 @@
 {
-  "content_version": 2900,
-  "version": "29.0",
+  "content_version": 3000,
+  "version": "30.0",
   "package_url": "lamina-ascii.pck",
-  "package_size": 24358720,
-  "sha256": "7ba717a434fdfec683c429f8964b97241bd5ac8d51f8e7c2336938ce44f2346d",
-  "notes": "v29: multiplayer corrigido. Teclado numerico proprio na tela para digitar o codigo/IP da sala (o teclado do Android nao abria no campo): visor grande, teclas 0-9, ponto, apagar e limpar. Ao CRIAR SALA o dono entra direto na arena e fica testando movimento, ataques e poderes livremente enquanto espera, com o codigo da sala grande no topo; quem entra tambem cai na arena. Quando o rival conecta, contagem 3-2-1 e o duelo melhor de 3 comeca. Selo v29."
+  "package_size": 26761616,
+  "sha256": "17601278f602e27743c396da561b7c9aefc12c158c00be163af549b29638c5fb",
+  "notes": "v30: Golem de Pedra com estilo proprio (murro direito/esquerdo, martelo de dois punhos, pisao sismico e terremoto — sem cortes de espada, chute ou lamina de fogo); ninja com katana propria e maga so com cajado de gelo. Personagens jogaveis com animacoes completas nas 8 direcoes igual ao principal (andar, parado, preparacao, golpe, recuperacao e morto). Teletransporte exclusivo do espadachim. No multiplayer, personagem escolhido por um fica bloqueado para o outro. Poderes com arte gerada realista em camadas, luz e particulas. Selo v30."
 }
