@@ -1,8 +1,1 @@
-{
-  "content_version": 3300,
-  "version": "33.0",
-  "package_url": "lamina-ascii.pck",
-  "package_size": 29268544,
-  "sha256": "94d877b414fffdc2af54db938af246999ca95e28d8513636c27ea09e5ff4bb43",
-  "notes": "v33: novo lutador so no multiplayer, GUERREIRO FURIA (original): careca barbudo palido de marca vermelha, corpo e animacoes nas 8 direcoes igual ao principal. Combo de 7 golpes arremessando as duas laminas acorrentadas com rajada de fogo (arte gerada), arco amplo, correntes visiveis ligando ao braco e retorno a mao, sem residuo. Poderes/especial/machado vem depois, um a um. Historia continua so com o principal, sem teletransporte/especial pros novos, rival nao repete personagem. Selo v33."
-}
+{"content_version":3400,"notes":"v34: LÂMINA CELESTIAL e ESPECIAL do personagem principal sem anel/esfera — modelo 3D realista. Celestial: três espadões celestiais cravados em leque (lâmina com volume e textura de aço gerada, guarda alada, gema, cabo e pomo) e as três lâminas que voam também são espadas 3D de verdade. Especial: crescente de aço derretido com volume (segmentos texturizados, fio branco-quente, línguas de chama 3D), chão rachado com runas e pedras rúnicas em volta. Arte gerada nova por cima, luz e partículas, sem resíduo. Só esses dois efeitos mudam. Selo v34.","package_size":30017584,"package_url":"lamina-ascii.pck","sha256":"9ac5ccc900aa5430317a61c346764dd052238dcd7d01defc7833fc84a4c1a653","version":"34.0"}
